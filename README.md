@@ -80,3 +80,7 @@ pip install pandas numpy matplotlib seaborn jupyter ipykernel
 This project demonstrates how Python can be used for data cleaning, exploratory analysis, correlation analysis, and visualization. It helps identify patterns in student academic performance and understand relationships between different variables.
 
 **Note:** Correlation indicates association and does not necessarily imply causation.
+
+## Project Dashboard
+
+![Student Performance Dashboard](output/charts/student_performance_dashboard.png)
