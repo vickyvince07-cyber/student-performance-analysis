@@ -1,0 +1,34 @@
+
+STUDENT PERFORMANCE ANALYSIS
+FINAL PROJECT REPORT
+
+Dataset: Portuguese Student Performance Dataset
+
+1. DATASET OVERVIEW
+Total Students: 649
+Total Columns: 33
+
+2. PERFORMANCE SUMMARY
+Average Final Grade: 11.91
+Highest Final Grade: 19
+Lowest Final Grade: 0
+
+3. STUDENT INFORMATION
+Average Age: 16.74
+Total Absences: 2375
+
+4. STUDY TIME ANALYSIS
+Category with Highest Average Grade: 3
+Average Grade: 13.23
+
+5. CORRELATION ANALYSIS
+Strongest Positive Correlation with G3:
+G2 (0.92)
+
+6. CONCLUSION
+The project explored student performance using Python.
+Data cleaning, exploratory data analysis, visualization,
+and correlation analysis were performed to identify
+patterns in student grades and related factors.
+
+Note: Correlation does not prove causation.

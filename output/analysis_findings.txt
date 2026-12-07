@@ -1,0 +1,29 @@
+
+STUDENT PERFORMANCE ANALYSIS
+KEY FINDINGS AND INSIGHTS
+
+1. Total students analyzed: 649
+
+2. Average final grade: 11.91
+
+3. Highest final grade: 19
+
+4. Lowest final grade: 0
+
+5. Study-time category with the highest average grade:
+   Category 3
+   Average grade: 13.23
+
+6. Gender-wise average final grades:
+sex
+F    12.25
+M    11.41
+
+7. Strongest positive correlation with final grade:
+   G2 (0.92)
+
+8. Strongest negative correlation with final grade:
+   failures (-0.39)
+
+Note:
+Correlation indicates association and does not prove causation.
